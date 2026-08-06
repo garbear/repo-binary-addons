@@ -1,1 +1,1 @@
-game.libretro https://github.com/kodi-game/game.libretro Q
+game.libretro https://github.com/kodi-game/game.libretro retroplayer-piers
