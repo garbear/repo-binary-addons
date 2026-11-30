@@ -1,1 +1,1 @@
-screensaver.greynetic https://github.com/xbmc/screensaver.greynetic Piers
+screensaver.greynetic https://github.com/xbmc/screensaver.greynetic Q

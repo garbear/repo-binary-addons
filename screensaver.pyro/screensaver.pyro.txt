@@ -1,1 +1,1 @@
-screensaver.pyro https://github.com/xbmc/screensaver.pyro Piers
+screensaver.pyro https://github.com/xbmc/screensaver.pyro Q

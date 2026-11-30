@@ -1,1 +1,1 @@
-vfs.sftp https://github.com/xbmc/vfs.sftp Piers
+vfs.sftp https://github.com/xbmc/vfs.sftp Q

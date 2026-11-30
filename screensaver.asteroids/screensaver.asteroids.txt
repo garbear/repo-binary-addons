@@ -1,1 +1,1 @@
-screensaver.asteroids https://github.com/xbmc/screensaver.asteroids Piers
+screensaver.asteroids https://github.com/xbmc/screensaver.asteroids Q

@@ -1,1 +1,1 @@
-audiodecoder.ncsf https://github.com/xbmc/audiodecoder.ncsf Piers
+audiodecoder.ncsf https://github.com/xbmc/audiodecoder.ncsf Q

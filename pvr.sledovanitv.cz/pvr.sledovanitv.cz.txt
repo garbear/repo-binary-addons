@@ -1,1 +1,1 @@
-pvr.sledovanitv.cz https://github.com/palinek/pvr.sledovanitv.cz Piers
+pvr.sledovanitv.cz https://github.com/palinek/pvr.sledovanitv.cz Q

@@ -1,1 +1,1 @@
-pvr.iptvsimple https://github.com/kodi-pvr/pvr.iptvsimple Piers
+pvr.iptvsimple https://github.com/kodi-pvr/pvr.iptvsimple Q

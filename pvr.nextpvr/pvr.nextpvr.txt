@@ -1,1 +1,1 @@
-pvr.nextpvr https://github.com/kodi-pvr/pvr.nextpvr Piers
+pvr.nextpvr https://github.com/kodi-pvr/pvr.nextpvr Q

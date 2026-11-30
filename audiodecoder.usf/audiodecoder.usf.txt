@@ -1,1 +1,1 @@
-audiodecoder.usf https://github.com/xbmc/audiodecoder.usf Piers
+audiodecoder.usf https://github.com/xbmc/audiodecoder.usf Q
